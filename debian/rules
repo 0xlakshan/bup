@@ -1,0 +1,13 @@
+#!/usr/bin/make -f
+%:
+	dh $@
+
+override_dh_auto_build:
+	make
+
+override_dh_auto_install:
+	make install DESTDIR=$(CURDIR)/debian/tmp
+	# Move files into correct hierarchy
+	mkdir -p debian/bup/usr/bin debian/bup/usr/share/man/man1
+	cp debian/tmp/bup debian/bup/usr/bin/
+	cp debian/tmp/bup.1 debian/bup/usr/share/man/man1/

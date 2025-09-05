@@ -1,0 +1,9 @@
+Package: bup
+Version: 1.0-1
+Section: utils
+Priority: optional
+Architecture: amd64
+Depends: libc6
+Maintainer: Lakshan Perera <lakshanperera.dev@gmail.com>
+Description: Linux backup utility
+ Lightweight command line utility to take timestamped backups of files and directories.
