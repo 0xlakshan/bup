@@ -1,4 +1,3 @@
-
 ## backup 📥
 
 **backup** is a lightweight, command line based backup utility for Linux, that lets you quickly take backups of files and directories.
@@ -27,3 +26,4 @@ man backup
 make clean
 ```
 
+**🚧 Project still under active development expect bugs If you find one, Please open an issue :)**
