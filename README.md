@@ -1,6 +1,7 @@
-## bup 📥
 
-**bup** is a lightweight, command line based backup utility for Linux, that lets you quickly take backups of files and directories.
+## backup 📥
+
+**backup** is a lightweight, command line based backup utility for Linux, that lets you quickly take backups of files and directories.
 
 #### Packages
 - Automatic timestamped backups: `~/.backups/2025-09-04-1115_Documents/`
@@ -13,15 +14,16 @@
 make
 
 # run
-./bup take ~/Documents
+./backup take ~/Documents
 
 # install system wide
 sudo make install
 
 # now use it globally
-bup take ~/notes.txt
-man bup
+backup take ~/notes.txt
+man backup
 
 # clean up binary
 make clean
 ```
+
